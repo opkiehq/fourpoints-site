@@ -17,7 +17,7 @@ Each page keeps the address it had on WordPress. A blog post is a page too: `con
 ## Making a change
 
 1. Edit the file on GitHub (the pencil icon) or in a local copy.
-2. Commit to `main`. The change goes live once it's deployed.
+2. Commit to `main`. Cloudflare builds and publishes it on its own, usually within a few minutes. If a build fails, the site stays as it was.
 
 To check a change on your own computer first: `npm install`, then `npm run dev`, and open the address it prints.
 
