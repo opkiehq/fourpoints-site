@@ -1,0 +1,27 @@
+{
+  "title": "Contact us – Four Points Travel",
+  "meta": [],
+  "canonical": "https://fourpointstravel.pro/contact/",
+  "jsonld": [],
+  "icons": [
+    "<link rel=\"icon\" href=\"/wp-content/uploads/2025/10/cropped-Screenshot-2025-10-31-at-12.05.51-PM-1-32x32.png\" sizes=\"32x32\" />",
+    "<link rel=\"icon\" href=\"/wp-content/uploads/2025/10/cropped-Screenshot-2025-10-31-at-12.05.51-PM-1-192x192.png\" sizes=\"192x192\" />",
+    "<link rel=\"apple-touch-icon\" href=\"/wp-content/uploads/2025/10/cropped-Screenshot-2025-10-31-at-12.05.51-PM-1-180x180.png\" />"
+  ],
+  "path": "/contact/",
+  "bodyClass": "wp-singular page-template-default page page-id-167 wp-custom-logo wp-embed-responsive wp-theme-generatepress post-image-aligned-center slideout-enabled slideout-mobile sticky-menu-slide no-sidebar nav-float-right one-container header-aligned-left dropdown-hover full-width-content",
+  "beforeHeader": "<a class=\"screen-reader-text skip-link\" href=\"#content\" title=\"Skip to content\">Skip to content</a>",
+  "noHeader": false,
+  "styleOrder": [
+    "wp-img-auto-sizes-contain-inline-css",
+    "wp-block-library-inline-css",
+    "classic-theme-styles-inline-css",
+    "global-styles-inline-css",
+    "generate-style-inline-css",
+    "generateblocks-inline-css",
+    "generate-offside-inline-css",
+    "wp-custom-css"
+  ],
+  "css": {},
+  "stylesheets": []
+}

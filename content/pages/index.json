@@ -1,0 +1,62 @@
+{
+  "title": "Four Points Travel",
+  "meta": [
+    "<link rel=\"preload\" as=\"image\" href=\"/wp-content/uploads/2025/07/AdobeStock_924954379-poster.jpg\" fetchpriority=\"high\">"
+  ],
+  "canonical": "https://fourpointstravel.pro/",
+  "jsonld": [],
+  "icons": [
+    "<link rel=\"icon\" href=\"/wp-content/uploads/2025/10/cropped-Screenshot-2025-10-31-at-12.05.51-PM-1-32x32.png\" sizes=\"32x32\" />",
+    "<link rel=\"icon\" href=\"/wp-content/uploads/2025/10/cropped-Screenshot-2025-10-31-at-12.05.51-PM-1-192x192.png\" sizes=\"192x192\" />",
+    "<link rel=\"apple-touch-icon\" href=\"/wp-content/uploads/2025/10/cropped-Screenshot-2025-10-31-at-12.05.51-PM-1-180x180.png\" />"
+  ],
+  "path": "/",
+  "bodyClass": "home wp-singular page-template-default page page-id-17 wp-custom-logo wp-embed-responsive wp-theme-generatepress post-image-aligned-center slideout-enabled slideout-mobile sticky-menu-slide no-sidebar nav-float-right one-container header-aligned-left dropdown-hover full-width-content",
+  "beforeHeader": "<a class=\"screen-reader-text skip-link\" href=\"#content\" title=\"Skip to content\">Skip to content</a>",
+  "noHeader": false,
+  "styleOrder": [
+    "wp-img-auto-sizes-contain-inline-css",
+    "wp-block-library-inline-css",
+    "classic-theme-styles-inline-css",
+    "global-styles-inline-css",
+    "generate-style-inline-css",
+    "generateblocks-inline-css",
+    "generate-offside-inline-css",
+    "wp-custom-css",
+    "css-7387f102f3",
+    "css-adfa088133",
+    "css-059e05aec3",
+    "css-1f9969bbac",
+    "css-04a4763069",
+    "css-536372cae2",
+    "css-1839872916",
+    "css-e3b27f474e",
+    "css-40fbda5fbf",
+    "css-24bf29e5af",
+    "css-70a34ce108",
+    "css-9160dcec41",
+    "css-784c2d7c28",
+    "css-3020fcfa60",
+    "css-c1b2c39a44",
+    "css-a99b5097c8"
+  ],
+  "css": {
+    "css-7387f102f3": "@keyframes fadeInUp {\n  0% { opacity: 0; transform: translateY(50px); }\n  100% { opacity: 1; transform: translateY(0); }\n}\n\n@keyframes slideInLeft {\n  0% { opacity: 0; transform: translateX(-100px); }\n  100% { opacity: 1; transform: translateX(0); }\n}\n\n@keyframes slideInRight {\n  0% { opacity: 0; transform: translateX(100px); }\n  100% { opacity: 1; transform: translateX(0); }\n}\n\n.hero-content {\n  animation: fadeInUp 1.2s ease-out 0.3s both;\n}\n\n.hero-subtitle {\n  animation: fadeInUp 1.2s ease-out 0.6s both;\n}\n\n.hero-buttons {\n  animation: fadeInUp 1.2s ease-out 0.9s both;\n}",
+    "css-adfa088133": ".gb-container-cruise006:hover {\n  transform: translateY(-10px);\n}",
+    "css-059e05aec3": ".gb-container-cruise015:hover {\n  transform: translateY(-10px);\n}",
+    "css-1f9969bbac": ".gb-container-partner006:hover {\n  transform: translateY(-5px);\n}",
+    "css-04a4763069": ".gb-container-partner008:hover {\n  transform: translateY(-5px);\n}",
+    "css-536372cae2": ".gb-container-partner010:hover {\n  transform: translateY(-5px);\n}",
+    "css-1839872916": ".gb-container-partner012:hover {\n  transform: translateY(-5px);\n}",
+    "css-e3b27f474e": ".gb-container-partner014:hover {\n  transform: translateY(-5px);\n}",
+    "css-40fbda5fbf": ".gb-container-partner016:hover {\n  transform: translateY(-5px);\n}",
+    "css-24bf29e5af": ".gb-container-partner018:hover {\n  transform: translateY(-5px);\n}",
+    "css-70a34ce108": ".gb-container-partner020:hover {\n  transform: translateY(-5px);\n}",
+    "css-9160dcec41": ".gb-container-dest006:hover {\n  transform: translateY(-10px);\n}",
+    "css-784c2d7c28": ".gb-container-dest011:hover {\n  transform: translateY(-10px);\n}",
+    "css-3020fcfa60": ".gb-container-dest016:hover {\n  transform: translateY(-10px);\n}",
+    "css-c1b2c39a44": ".gb-container-dest021:hover {\n  transform: translateY(-10px);\n}",
+    "css-a99b5097c8": "/* Custom newsletter form styling */\n#inline-rES4kaKXm83j9psjlimG {\n  background: white !important;\n}"
+  },
+  "stylesheets": []
+}

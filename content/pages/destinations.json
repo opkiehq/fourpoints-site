@@ -1,0 +1,42 @@
+{
+  "title": "Destinations – Four Points Travel",
+  "meta": [],
+  "canonical": "https://fourpointstravel.pro/destinations/",
+  "jsonld": [],
+  "icons": [
+    "<link rel=\"icon\" href=\"/wp-content/uploads/2025/10/cropped-Screenshot-2025-10-31-at-12.05.51-PM-1-32x32.png\" sizes=\"32x32\" />",
+    "<link rel=\"icon\" href=\"/wp-content/uploads/2025/10/cropped-Screenshot-2025-10-31-at-12.05.51-PM-1-192x192.png\" sizes=\"192x192\" />",
+    "<link rel=\"apple-touch-icon\" href=\"/wp-content/uploads/2025/10/cropped-Screenshot-2025-10-31-at-12.05.51-PM-1-180x180.png\" />"
+  ],
+  "path": "/destinations/",
+  "bodyClass": "wp-singular page-template-default page page-id-3050 wp-custom-logo wp-embed-responsive wp-theme-generatepress post-image-aligned-center slideout-enabled slideout-mobile sticky-menu-slide no-sidebar nav-float-right one-container header-aligned-left dropdown-hover full-width-content",
+  "beforeHeader": "<a class=\"screen-reader-text skip-link\" href=\"#content\" title=\"Skip to content\">Skip to content</a>",
+  "noHeader": false,
+  "styleOrder": [
+    "wp-img-auto-sizes-contain-inline-css",
+    "wp-block-library-inline-css",
+    "classic-theme-styles-inline-css",
+    "global-styles-inline-css",
+    "generate-style-inline-css",
+    "generateblocks-inline-css",
+    "generate-offside-inline-css",
+    "wp-custom-css",
+    "css-3314f73774",
+    "css-5adff8f24e",
+    "css-44b033495c",
+    "css-9dfdc15634",
+    "css-f777e76157",
+    "css-0962295d99",
+    "css-b6a8db94a5"
+  ],
+  "css": {
+    "css-3314f73774": ".gb-container-dest706:hover {\n  transform: translateY(-5px);\n}",
+    "css-5adff8f24e": ".gb-container-dest719:hover {\n  transform: translateY(-5px);\n}",
+    "css-44b033495c": ".gb-container-dest732:hover {\n  transform: translateY(-5px);\n}",
+    "css-9dfdc15634": ".gb-container-dest745:hover {\n  transform: translateY(-5px);\n}",
+    "css-f777e76157": ".gb-container-ocean806:hover {\n  transform: translateY(-5px);\n}",
+    "css-0962295d99": ".gb-container-ocean812:hover {\n  transform: translateY(-5px);\n}",
+    "css-b6a8db94a5": ".gb-container-ocean818:hover {\n  transform: translateY(-5px);\n}"
+  },
+  "stylesheets": []
+}

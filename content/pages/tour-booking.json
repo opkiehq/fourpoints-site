@@ -1,0 +1,34 @@
+{
+  "title": "Book a Tour – Four Points Travel",
+  "meta": [],
+  "canonical": "https://fourpointstravel.pro/tour-booking/",
+  "jsonld": [],
+  "icons": [
+    "<link rel=\"icon\" href=\"/wp-content/uploads/2025/10/cropped-Screenshot-2025-10-31-at-12.05.51-PM-1-32x32.png\" sizes=\"32x32\" />",
+    "<link rel=\"icon\" href=\"/wp-content/uploads/2025/10/cropped-Screenshot-2025-10-31-at-12.05.51-PM-1-192x192.png\" sizes=\"192x192\" />",
+    "<link rel=\"apple-touch-icon\" href=\"/wp-content/uploads/2025/10/cropped-Screenshot-2025-10-31-at-12.05.51-PM-1-180x180.png\" />"
+  ],
+  "path": "/tour-booking/",
+  "bodyClass": "wp-singular page-template-default page page-id-2897 wp-custom-logo wp-embed-responsive wp-theme-generatepress post-image-aligned-center slideout-enabled slideout-mobile sticky-menu-slide no-sidebar nav-float-right one-container header-aligned-left dropdown-hover",
+  "beforeHeader": "<a class=\"screen-reader-text skip-link\" href=\"#content\" title=\"Skip to content\">Skip to content</a>",
+  "noHeader": false,
+  "styleOrder": [
+    "wp-img-auto-sizes-contain-inline-css",
+    "wp-block-library-inline-css",
+    "classic-theme-styles-inline-css",
+    "global-styles-inline-css",
+    "generate-style-inline-css",
+    "generateblocks-inline-css",
+    "generate-offside-inline-css",
+    "wp-custom-css",
+    "css-4453f6fde3",
+    "css-0e5289fb0f",
+    "css-f9375ad044"
+  ],
+  "css": {
+    "css-4453f6fde3": ".gb-container-types506:hover {\n  transform: translateY(-5px);\n}",
+    "css-0e5289fb0f": ".gb-container-types510:hover {\n  transform: translateY(-5px);\n}",
+    "css-f9375ad044": ".gb-container-types514:hover {\n  transform: translateY(-5px);\n}"
+  },
+  "stylesheets": []
+}

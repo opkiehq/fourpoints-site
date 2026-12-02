@@ -1,0 +1,42 @@
+{
+  "title": "Book an All-Inclusive – Four Points Travel",
+  "meta": [],
+  "canonical": "https://fourpointstravel.pro/all-inclusive-booking/",
+  "jsonld": [],
+  "icons": [
+    "<link rel=\"icon\" href=\"/wp-content/uploads/2025/10/cropped-Screenshot-2025-10-31-at-12.05.51-PM-1-32x32.png\" sizes=\"32x32\" />",
+    "<link rel=\"icon\" href=\"/wp-content/uploads/2025/10/cropped-Screenshot-2025-10-31-at-12.05.51-PM-1-192x192.png\" sizes=\"192x192\" />",
+    "<link rel=\"apple-touch-icon\" href=\"/wp-content/uploads/2025/10/cropped-Screenshot-2025-10-31-at-12.05.51-PM-1-180x180.png\" />"
+  ],
+  "path": "/all-inclusive-booking/",
+  "bodyClass": "wp-singular page-template-default page page-id-2890 wp-custom-logo wp-embed-responsive wp-theme-generatepress post-image-aligned-center slideout-enabled slideout-mobile sticky-menu-slide no-sidebar nav-float-right one-container header-aligned-left dropdown-hover",
+  "beforeHeader": "<a class=\"screen-reader-text skip-link\" href=\"#content\" title=\"Skip to content\">Skip to content</a>",
+  "noHeader": false,
+  "styleOrder": [
+    "wp-img-auto-sizes-contain-inline-css",
+    "wp-block-library-inline-css",
+    "classic-theme-styles-inline-css",
+    "global-styles-inline-css",
+    "generate-style-inline-css",
+    "generateblocks-inline-css",
+    "generate-offside-inline-css",
+    "wp-custom-css",
+    "css-0022504d22",
+    "css-712a11df6e",
+    "css-468cdb367a",
+    "css-04e4defb0f",
+    "css-7e350c1efa",
+    "css-e3c21c4974",
+    "css-f0c8cafe4b"
+  ],
+  "css": {
+    "css-0022504d22": ".gb-container-partners406:hover {\n  transform: translateY(-2px);\n}",
+    "css-712a11df6e": ".gb-container-partners408:hover {\n  transform: translateY(-2px);\n}",
+    "css-468cdb367a": ".gb-container-partners410:hover {\n  transform: translateY(-2px);\n}",
+    "css-04e4defb0f": ".gb-container-partners412:hover {\n  transform: translateY(-2px);\n}",
+    "css-7e350c1efa": ".gb-container-partners414:hover {\n  transform: translateY(-2px);\n}",
+    "css-e3c21c4974": ".gb-container-partners416:hover {\n  transform: translateY(-2px);\n}",
+    "css-f0c8cafe4b": ".gb-container-partners418:hover {\n  transform: translateY(-2px);\n}"
+  },
+  "stylesheets": []
+}

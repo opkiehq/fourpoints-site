@@ -1,0 +1,50 @@
+{
+  "title": "European Ocean Cruises – Four Points Travel",
+  "meta": [],
+  "canonical": "https://fourpointstravel.pro/european-ocean-cruises/",
+  "jsonld": [],
+  "icons": [
+    "<link rel=\"icon\" href=\"/wp-content/uploads/2025/10/cropped-Screenshot-2025-10-31-at-12.05.51-PM-1-32x32.png\" sizes=\"32x32\" />",
+    "<link rel=\"icon\" href=\"/wp-content/uploads/2025/10/cropped-Screenshot-2025-10-31-at-12.05.51-PM-1-192x192.png\" sizes=\"192x192\" />",
+    "<link rel=\"apple-touch-icon\" href=\"/wp-content/uploads/2025/10/cropped-Screenshot-2025-10-31-at-12.05.51-PM-1-180x180.png\" />"
+  ],
+  "path": "/european-ocean-cruises/",
+  "bodyClass": "wp-singular page-template-default page page-id-3011 wp-custom-logo wp-embed-responsive wp-theme-generatepress post-image-aligned-center slideout-enabled slideout-mobile sticky-menu-slide no-sidebar nav-float-right one-container header-aligned-left dropdown-hover full-width-content",
+  "beforeHeader": "<a class=\"screen-reader-text skip-link\" href=\"#content\" title=\"Skip to content\">Skip to content</a>",
+  "noHeader": false,
+  "styleOrder": [
+    "wp-img-auto-sizes-contain-inline-css",
+    "wp-block-library-inline-css",
+    "classic-theme-styles-inline-css",
+    "global-styles-inline-css",
+    "generate-style-inline-css",
+    "generateblocks-inline-css",
+    "generate-offside-inline-css",
+    "wp-custom-css",
+    "css-56d4107529",
+    "css-07d6477941",
+    "css-0c1318eb9e",
+    "css-53cf48f153",
+    "css-cddb35d62b",
+    "css-94d80e0dae",
+    "css-41eca7ae1f",
+    "css-3dfd8d7d5e",
+    "css-83f9f958a7",
+    "css-8acb2665a8",
+    "css-0cbbdbf220"
+  ],
+  "css": {
+    "css-56d4107529": "@keyframes fadeInUp {\n  0% { opacity: 0; transform: translateY(50px); }\n  100% { opacity: 1; transform: translateY(0); }\n}\n\n@keyframes slideInRight {\n  0% { opacity: 0; transform: translateX(50px); }\n  100% { opacity: 1; transform: translateX(0); }\n}\n\n.ocean-badge {\n  animation: slideInRight 1.2s ease-out 0.2s both;\n}\n\n.ocean-title {\n  animation: fadeInUp 1.2s ease-out 0.4s both;\n}\n\n.ocean-subtitle {\n  animation: fadeInUp 1.2s ease-out 0.6s both;\n}\n\n.ocean-cta {\n  animation: fadeInUp 1.2s ease-out 0.8s both;\n}",
+    "css-07d6477941": ".gb-container-oceandest006:hover {\n  transform: translateY(-10px);\n}",
+    "css-0c1318eb9e": ".gb-container-oceandest012:hover {\n  transform: translateY(-10px);\n}",
+    "css-53cf48f153": ".gb-container-oceandest018:hover {\n  transform: translateY(-10px);\n}",
+    "css-cddb35d62b": ".gb-container-oceandest024:hover {\n  transform: translateY(-10px);\n}",
+    "css-94d80e0dae": ".gb-container-oceanlines006:hover {\n  transform: translateY(-5px);\n}",
+    "css-41eca7ae1f": ".gb-container-oceanlines008:hover {\n  transform: translateY(-5px);\n}",
+    "css-3dfd8d7d5e": ".gb-container-oceanlines010:hover {\n  transform: translateY(-5px);\n}",
+    "css-83f9f958a7": ".gb-container-oceanlines012:hover {\n  transform: translateY(-5px);\n}",
+    "css-8acb2665a8": ".gb-container-oceanlines014:hover {\n  transform: translateY(-5px);\n}",
+    "css-0cbbdbf220": ".gb-container-oceanlines016:hover {\n  transform: translateY(-5px);\n}"
+  },
+  "stylesheets": []
+}

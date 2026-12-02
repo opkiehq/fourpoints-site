@@ -1,0 +1,129 @@
+{
+  "name": "Four Points Travel",
+  "origin": "https://fourpointstravel.pro",
+  "productionHost": "fourpointstravel.pro",
+  "redirectHosts": [
+    "www.fourpointstravel.pro"
+  ],
+  "industry": "travel",
+  "tags": [
+    "travel-agency"
+  ],
+  "sitemap": [
+    "/wp-sitemap-posts-page-1.xml",
+    "/wp-sitemap-posts-post-1.xml"
+  ],
+  "redirects": [
+    {
+      "source": "/wp-content/uploads/2025/07/AdobeStock_924954379.mov",
+      "destination": "/wp-content/uploads/2025/07/AdobeStock_924954379.mp4"
+    },
+    {
+      "source": "/category/uncategorized/",
+      "destination": "/travel-tips/"
+    },
+    {
+      "source": "/category/blog-posts/",
+      "destination": "/travel-tips/"
+    },
+    {
+      "source": "/category/outings/",
+      "destination": "/travel-tips/"
+    },
+    {
+      "source": "/tag/belgium/",
+      "destination": "/travel-tips/"
+    },
+    {
+      "source": "/tag/river-cruise/",
+      "destination": "/travel-tips/"
+    },
+    {
+      "source": "/tag/the-netherlands/",
+      "destination": "/travel-tips/"
+    },
+    {
+      "source": "/tag/ama-waterways/",
+      "destination": "/travel-tips/"
+    },
+    {
+      "source": "/tag/family-travel/",
+      "destination": "/travel-tips/"
+    },
+    {
+      "source": "/tag/river-cruise-vs-ocean-cruise/",
+      "destination": "/travel-tips/"
+    },
+    {
+      "source": "/tag/travel/",
+      "destination": "/travel-tips/"
+    },
+    {
+      "source": "/tag/travel-advice/",
+      "destination": "/travel-tips/"
+    },
+    {
+      "source": "/tag/travel-tips/",
+      "destination": "/travel-tips/"
+    },
+    {
+      "source": "/tag/cruise/",
+      "destination": "/travel-tips/"
+    },
+    {
+      "source": "/tag/cruise-tips/",
+      "destination": "/travel-tips/"
+    },
+    {
+      "source": "/tag/cruise-tricks/",
+      "destination": "/travel-tips/"
+    },
+    {
+      "source": "/tag/cruise-vacation/",
+      "destination": "/travel-tips/"
+    },
+    {
+      "source": "/tag/cruising/",
+      "destination": "/travel-tips/"
+    },
+    {
+      "source": "/tag/travel-tips-and-tricks/",
+      "destination": "/travel-tips/"
+    },
+    {
+      "source": "/author/fineouting/",
+      "destination": "/about/"
+    },
+    {
+      "source": "/wp-sitemap.xml",
+      "destination": "/sitemap_index.xml"
+    },
+    {
+      "source": "/wp-sitemap-posts-page-1.xml",
+      "destination": "/page-sitemap.xml"
+    },
+    {
+      "source": "/5-hits-and-misses-of-dublin/",
+      "destination": "/5-things-to-do-and-avoid-in-dublin/"
+    },
+    {
+      "source": "/wp-sitemap-posts-post-1.xml",
+      "destination": "/page-sitemap.xml"
+    }
+  ],
+  "dropPages": [],
+  "linkFixes": {
+    "/book-travel": "/book-travel/",
+    "/contact": "/contact/",
+    "/european-ocean-cruises": "/european-ocean-cruises/",
+    "/european-river-cruises": "/european-river-cruises/",
+    "/italy-for-first-timers": "/italy-for-first-timers/",
+    "/5-hits-and-misses-of-dublin/": "/5-things-to-do-and-avoid-in-dublin/",
+    "/author/fineouting/": "/about/",
+    "/blog": "/travel-tips/",
+    "/european-cruises": "/destinations/",
+    "/book-european-cruise": "/cruise-booking/",
+    "/travel-inquiry/": "/contact/"
+  },
+  "dropMissingImages": true
+}

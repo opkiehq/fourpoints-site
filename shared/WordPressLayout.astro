@@ -1,0 +1,71 @@
+---
+// Renders one page imported from WordPress (see scripts/import-wordpress.py):
+// the SEO head captured from the live site, the theme's style blocks in
+// their original order, and the shared header and footer around the page
+// body. Every legacy site uses this; each site passes in its own partials.
+interface Props {
+  page: {
+    path: string;
+    title: string;
+    meta: string[];
+    canonical: string | null;
+    jsonld: string[];
+    icons: string[];
+    bodyClass: string;
+    beforeHeader?: string;
+    // Pages WordPress showed without the site header (GeneratePress
+    // "disable elements"), like a bare form page.
+    noHeader?: boolean;
+    styleOrder: string[];
+    css: Record<string, string>;
+    stylesheets: string[];
+  };
+  partials: {
+    header: string;
+    footer: string;
+    scripts: string;
+    styles: Record<string, string>;
+    stylesheets: string[];
+  };
+  body: string;
+}
+
+const { page, partials, body } = Astro.props;
+
+// Mark the current page in the menu, the way WordPress did, so the active
+// item keeps its highlight.
+const header = partials.header.replace(
+  /<li([^>]*?)class="([^"]*menu-item[^"]*)"([^>]*)>(\s*<a[^>]*href=")([^"]*)"/g,
+  (match, pre, cls, post, aOpen, href) =>
+    href === page.path
+      ? `<li${pre}class="${cls} current-menu-item current_page_item"${post}>${aOpen}${href}" aria-current="page"`
+      : match,
+);
+
+const styles = page.styleOrder
+  .map((id) => partials.styles[id] ?? page.css[id])
+  .filter(Boolean);
+const stylesheets = [...partials.stylesheets, ...page.stylesheets];
+---
+
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{page.title}</title>
+    <Fragment set:html={page.meta.join('\n')} />
+    {page.canonical && <link rel="canonical" href={page.canonical} />}
+    <Fragment set:html={page.icons.join('\n')} />
+    {stylesheets.map((href) => <link rel="stylesheet" href={href} />)}
+    {styles.map((css) => <style is:inline set:html={css} />)}
+    {page.jsonld.map((json) => <script type="application/ld+json" is:inline set:html={json} />)}
+  </head>
+  <body class={page.bodyClass} itemtype="https://schema.org/WebPage" itemscope>
+    <Fragment set:html={page.beforeHeader ?? ''} />
+    {!page.noHeader && <Fragment set:html={header} />}
+    <Fragment set:html={body} />
+    <Fragment set:html={partials.footer} />
+    <Fragment set:html={partials.scripts} />
+  </body>
+</html>

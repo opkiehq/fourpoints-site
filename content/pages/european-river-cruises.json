@@ -1,0 +1,48 @@
+{
+  "title": "European River Cruises – Four Points Travel",
+  "meta": [],
+  "canonical": "https://fourpointstravel.pro/european-river-cruises/",
+  "jsonld": [],
+  "icons": [
+    "<link rel=\"icon\" href=\"/wp-content/uploads/2025/10/cropped-Screenshot-2025-10-31-at-12.05.51-PM-1-32x32.png\" sizes=\"32x32\" />",
+    "<link rel=\"icon\" href=\"/wp-content/uploads/2025/10/cropped-Screenshot-2025-10-31-at-12.05.51-PM-1-192x192.png\" sizes=\"192x192\" />",
+    "<link rel=\"apple-touch-icon\" href=\"/wp-content/uploads/2025/10/cropped-Screenshot-2025-10-31-at-12.05.51-PM-1-180x180.png\" />"
+  ],
+  "path": "/european-river-cruises/",
+  "bodyClass": "wp-singular page-template-default page page-id-2992 wp-custom-logo wp-embed-responsive wp-theme-generatepress post-image-aligned-center slideout-enabled slideout-mobile sticky-menu-slide no-sidebar nav-float-right one-container header-aligned-left dropdown-hover full-width-content",
+  "beforeHeader": "<a class=\"screen-reader-text skip-link\" href=\"#content\" title=\"Skip to content\">Skip to content</a>",
+  "noHeader": false,
+  "styleOrder": [
+    "wp-img-auto-sizes-contain-inline-css",
+    "wp-block-library-inline-css",
+    "classic-theme-styles-inline-css",
+    "global-styles-inline-css",
+    "generate-style-inline-css",
+    "generateblocks-inline-css",
+    "generate-offside-inline-css",
+    "wp-custom-css",
+    "css-dd135c7e14",
+    "css-0cebbe6821",
+    "css-09a3c12a22",
+    "css-ef0df8e091",
+    "css-4090e089dc",
+    "css-5d94d7bf65",
+    "css-a07c50f388",
+    "css-d98b17ad8f",
+    "css-c404a9e8a4",
+    "css-5f215bc273"
+  ],
+  "css": {
+    "css-dd135c7e14": "@keyframes fadeInUp {\n  0% { opacity: 0; transform: translateY(50px); }\n  100% { opacity: 1; transform: translateY(0); }\n}\n\n@keyframes slideInLeft {\n  0% { opacity: 0; transform: translateX(-50px); }\n  100% { opacity: 1; transform: translateX(0); }\n}\n\n.hero-badge {\n  animation: slideInLeft 1.2s ease-out 0.2s both;\n}\n\n.hero-title {\n  animation: fadeInUp 1.2s ease-out 0.4s both;\n}\n\n.hero-subtitle {\n  animation: fadeInUp 1.2s ease-out 0.6s both;\n}\n\n.hero-cta {\n  animation: fadeInUp 1.2s ease-out 0.8s both;\n}",
+    "css-0cebbe6821": ".gb-container-riverdest006:hover {\n  transform: translateY(-10px);\n}",
+    "css-09a3c12a22": ".gb-container-riverdest012:hover {\n  transform: translateY(-10px);\n}",
+    "css-ef0df8e091": ".gb-container-riverdest018:hover {\n  transform: translateY(-10px);\n}",
+    "css-4090e089dc": ".gb-container-riverlines006:hover {\n  transform: translateY(-5px);\n}",
+    "css-5d94d7bf65": ".gb-container-riverlines008:hover {\n  transform: translateY(-5px);\n}",
+    "css-a07c50f388": ".gb-container-riverlines010:hover {\n  transform: translateY(-5px);\n}",
+    "css-d98b17ad8f": ".gb-container-riverlines012:hover {\n  transform: translateY(-5px);\n}",
+    "css-c404a9e8a4": ".gb-container-riverlines014:hover {\n  transform: translateY(-5px);\n}",
+    "css-5f215bc273": ".gb-container-riverlines016:hover {\n  transform: translateY(-5px);\n}"
+  },
+  "stylesheets": []
+}

@@ -1,0 +1,22 @@
+---
+import WordPressLayout from '../../shared/WordPressLayout.astro';
+import { wordpressPaths } from '../../shared/wordpress-pages.js';
+import site from '../../site.json';
+import header from '../../content/partials/header.html?raw';
+import footer from '../../content/partials/footer.html?raw';
+import scripts from '../../content/partials/scripts.html?raw';
+import styles from '../../content/partials/styles.json';
+import stylesheets from '../../content/partials/stylesheets.json';
+
+export function getStaticPaths() {
+  return wordpressPaths({
+    site,
+    metas: import.meta.glob('../../content/pages/*.json', { eager: true, import: 'default' }),
+    bodies: import.meta.glob('../../content/pages/*.html', { eager: true, query: '?raw', import: 'default' }),
+  });
+}
+
+const { page, body } = Astro.props;
+---
+
+<WordPressLayout page={page} body={body} partials={{ header, footer, scripts, styles, stylesheets }} />

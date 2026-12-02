@@ -1,0 +1,46 @@
+{
+  "title": "Book Travel – Four Points Travel",
+  "meta": [],
+  "canonical": "https://fourpointstravel.pro/book-travel/",
+  "jsonld": [],
+  "icons": [
+    "<link rel=\"icon\" href=\"/wp-content/uploads/2025/10/cropped-Screenshot-2025-10-31-at-12.05.51-PM-1-32x32.png\" sizes=\"32x32\" />",
+    "<link rel=\"icon\" href=\"/wp-content/uploads/2025/10/cropped-Screenshot-2025-10-31-at-12.05.51-PM-1-192x192.png\" sizes=\"192x192\" />",
+    "<link rel=\"apple-touch-icon\" href=\"/wp-content/uploads/2025/10/cropped-Screenshot-2025-10-31-at-12.05.51-PM-1-180x180.png\" />"
+  ],
+  "path": "/book-travel/",
+  "bodyClass": "wp-singular page-template-default page page-id-2514 wp-custom-logo wp-embed-responsive wp-theme-generatepress post-image-aligned-center slideout-enabled slideout-mobile sticky-menu-slide no-sidebar nav-float-right one-container header-aligned-left dropdown-hover full-width-content",
+  "beforeHeader": "<a class=\"screen-reader-text skip-link\" href=\"#content\" title=\"Skip to content\">Skip to content</a>",
+  "noHeader": false,
+  "styleOrder": [
+    "wp-img-auto-sizes-contain-inline-css",
+    "wp-block-library-inline-css",
+    "wp-block-paragraph-inline-css",
+    "classic-theme-styles-inline-css",
+    "global-styles-inline-css",
+    "generate-style-inline-css",
+    "generateblocks-inline-css",
+    "generate-offside-inline-css",
+    "wp-custom-css",
+    "css-1ece4556b1",
+    "css-d456570e81",
+    "css-0826bd921a",
+    "css-eb7e77be0d",
+    "css-6302cef42f",
+    "css-3f26d21093",
+    "css-de148af8d2",
+    "css-cf0418085d"
+  ],
+  "css": {
+    "wp-block-paragraph-inline-css": ".is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:1.25em 2.375em}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*=\"writing-mode:vertical-lr\"],p.has-text-align-right[style*=\"writing-mode:vertical-rl\"]{rotate:180deg}\n/*# sourceURL=https://fourpointstravel.pro/wp-includes/blocks/paragraph/style.min.css */",
+    "css-1ece4556b1": ".gb-container-types003:hover {\n  transform: translateY(-10px);\n}",
+    "css-d456570e81": ".gb-container-types017:hover {\n  transform: translateY(-10px);\n}",
+    "css-0826bd921a": ".gb-container-lines006:hover {\n  transform: translateY(-5px);\n}",
+    "css-eb7e77be0d": ".gb-container-lines010:hover {\n  transform: translateY(-5px);\n}",
+    "css-6302cef42f": ".gb-container-lines014:hover {\n  transform: translateY(-5px);\n}",
+    "css-3f26d21093": ".gb-container-lines018:hover {\n  transform: translateY(-5px);\n}",
+    "css-de148af8d2": ".gb-container-lines022:hover {\n  transform: translateY(-5px);\n}",
+    "css-cf0418085d": ".gb-container-lines026:hover {\n  transform: translateY(-5px);\n}"
+  },
+  "stylesheets": []
+}
