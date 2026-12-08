@@ -45,10 +45,41 @@ const header = partials.header.replace(
 // A page's own copy of a style block wins over the shared one. WordPress
 // writes some blocks per page (GenerateBlocks CSS holds only the rules for
 // that page's blocks), so those live in the page's JSON.
-const styles = page.styleOrder
-  .map((id) => page.css[id] ?? partials.styles[id])
-  .filter(Boolean);
-const stylesheets = [...partials.stylesheets, ...page.stylesheets];
+//
+// Stylesheets go where WordPress put them, between the style blocks, because
+// later rules win ties: loading them all first (as this layout used to) let
+// the theme's inline CSS override them and broke the header menu. Each one
+// follows the style block named here; WordPress's order among stylesheets
+// that share a slot is the order of this list.
+const STYLESHEET_SLOTS: [string, string][] = [
+  ['/components/comments.min.css', 'global-styles-inline-css'],
+  ['/generatepress/assets/css/main.min.css', 'global-styles-inline-css'],
+  ['fonts.googleapis.com/', 'generate-style-inline-css'],
+  ['/uploads/generatepress/style.min.css', 'generate-style-inline-css'],
+  ['/blog/functions/css/featured-images.min.css', 'generateblocks-inline-css'],
+  ['/menu-plus/functions/css/offside.min.css', 'generateblocks-inline-css'],
+];
+const slotOf = (href: string) => {
+  const i = STYLESHEET_SLOTS.findIndex(([match]) => href.includes(match));
+  return i === -1 ? { rank: STYLESHEET_SLOTS.length, after: '' } : { rank: i, after: STYLESHEET_SLOTS[i][1] };
+};
+const stylesheets = [...partials.stylesheets, ...page.stylesheets].sort(
+  (a, b) => slotOf(a).rank - slotOf(b).rank,
+);
+const placed = new Set<string>();
+const head: { href?: string; css?: string }[] = [];
+for (const id of page.styleOrder) {
+  const css = page.css[id] ?? partials.styles[id];
+  if (css) head.push({ css });
+  for (const href of stylesheets) {
+    if (!placed.has(href) && slotOf(href).after === id) {
+      head.push({ href });
+      placed.add(href);
+    }
+  }
+}
+// Anything without a slot (or whose slot is missing) goes at the end.
+for (const href of stylesheets) if (!placed.has(href)) head.push({ href });
 ---
 
 <!doctype html>
@@ -60,8 +91,9 @@ const stylesheets = [...partials.stylesheets, ...page.stylesheets];
     <Fragment set:html={page.meta.join('\n')} />
     {page.canonical && <link rel="canonical" href={page.canonical} />}
     <Fragment set:html={page.icons.join('\n')} />
-    {stylesheets.map((href) => <link rel="stylesheet" href={href} />)}
-    {styles.map((css) => <style is:inline set:html={css} />)}
+    {head.map((item) =>
+      item.href ? <link rel="stylesheet" href={item.href} /> : <style is:inline set:html={item.css} />,
+    )}
     {page.jsonld.map((json) => <script type="application/ld+json" is:inline set:html={json} />)}
   </head>
   <body class={page.bodyClass} itemtype="https://schema.org/WebPage" itemscope>
