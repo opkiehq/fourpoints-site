@@ -42,8 +42,11 @@ const header = partials.header.replace(
       : match,
 );
 
+// A page's own copy of a style block wins over the shared one. WordPress
+// writes some blocks per page (GenerateBlocks CSS holds only the rules for
+// that page's blocks), so those live in the page's JSON.
 const styles = page.styleOrder
-  .map((id) => partials.styles[id] ?? page.css[id])
+  .map((id) => page.css[id] ?? partials.styles[id])
   .filter(Boolean);
 const stylesheets = [...partials.stylesheets, ...page.stylesheets];
 ---
