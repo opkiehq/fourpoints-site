@@ -9,6 +9,15 @@
   // alongside the real domain (they get noindex from shared/worker.js).
   "workers_dev": true,
   "preview_urls": true,
+  // The real domain. Routes, not custom domains: both hostnames keep their
+  // proxied DNS records (which still point at the old WordPress host), and the
+  // Worker answers every request before it reaches that host. Removing these
+  // routes would put WordPress back. www is sent to the bare domain by
+  // shared/worker.js.
+  "routes": [
+    { "pattern": "fourpointstravel.pro/*", "zone_name": "fourpointstravel.pro" },
+    { "pattern": "www.fourpointstravel.pro/*", "zone_name": "fourpointstravel.pro" }
+  ],
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
