@@ -9,6 +9,12 @@
   // alongside the real domain (they get noindex from shared/worker.js).
   "workers_dev": true,
   "preview_urls": true,
+  // The real domain, as Workers Custom Domains (Cloudflare manages their DNS
+  // records). www is sent to the bare domain by shared/worker.js.
+  "routes": [
+    { "pattern": "fourpointstravel.pro", "custom_domain": true },
+    { "pattern": "www.fourpointstravel.pro", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
