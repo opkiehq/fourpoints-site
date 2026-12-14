@@ -1,6 +1,6 @@
 {
   "title": "Book a Tour – Four Points Travel",
-  "meta": [],
+  "meta": ["<meta name=\"description\" content=\"Book a guided tour with Four Points Travel. Expert help choosing escorted and small-group tours around the world.\">"],
   "canonical": "https://fourpointstravel.pro/tour-booking/",
   "jsonld": [],
   "icons": [
